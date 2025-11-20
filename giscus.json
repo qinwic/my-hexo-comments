@@ -1,0 +1,9 @@
+        {
+          "origins": [
+            "http://localhost:4000",
+           "https://posts.netlib.re"
+          ],
+          "originsRegex": [
+            "http://localhost:[0-9]+"
+          ]
+        }  
